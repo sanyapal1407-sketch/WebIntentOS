@@ -1,0 +1,22 @@
+{
+    "title": "WebIntentOS Workflow Report",
+    "generated_at": "2026-12-08T06:06:06.332992",
+    "total_products": 3,
+    "results": [
+        {
+            "name": "Laptop B",
+            "price": 55000,
+            "performance": 90
+        },
+        {
+            "name": "Laptop A",
+            "price": 45000,
+            "performance": 75
+        },
+        {
+            "name": "Laptop C",
+            "price": 40000,
+            "performance": 65
+        }
+    ]
+}
